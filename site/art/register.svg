@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120"><title>Original divided difference triangle</title>
+<rect width="180" height="120" rx="3" fill="#3e302f"/>
+<g stroke="#b16b39" fill="none" stroke-width="1.4">
+<path d="M15 18L40 45L65 18M65 18L90 45L115 18M115 18L140 45L165 18"/>
+<path d="M40 45L65 72L90 45M90 45L115 72L140 45M65 72L90 99L115 72"/></g>
+<g fill="#dfc9cb"><circle cx="15" cy="18" r="5"/><circle cx="65" cy="18" r="5"/>
+<circle cx="115" cy="18" r="5"/><circle cx="165" cy="18" r="5"/><circle cx="40" cy="45" r="5"/>
+<circle cx="90" cy="45" r="5"/><circle cx="140" cy="45" r="5"/><circle cx="65" cy="72" r="5"/>
+<circle cx="115" cy="72" r="5"/><circle cx="90" cy="99" r="5"/></g></svg>
