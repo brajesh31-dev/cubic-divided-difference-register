@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cubic Divided Difference Register — Newton interpolation on nonuniform nodes</title>
+<meta name="description" content="Explore exact divided differences and cubic Newton interpolation on four fixed symbolic nodes.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/cubic-divided-difference-register/"><link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to divided difference bench</a>
+<header><span>CUBIC / DIVIDED DIFFERENCE REGISTER</span><span>NUMBER STUDIES · PLATE 06</span></header>
+<main><section class="intro"><div><p class="label">NONUNIFORM NODES / NEWTON BASIS</p>
+<h1>Build the triangle.<br>Read the cubic.</h1><p>Declare four integer values at fixed symbolic nodes −2, −1, 1 and 3.
+Inspect the actual divided-difference triangle and exact rational half-step sample values,
+including linear and constant cases. This is declared polynomial arithmetic, not prediction.</p></div>
+<img src="./art/register.svg" alt="Original divided-difference triangle illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / EXACT SAMPLE PLOT</p>
+<div class="plots"><figure><figcaption>Applied half-step samples</figcaption>
+<svg id="graph" viewBox="0 0 320 220" role="img" aria-label="Applied sampled cubic"></svg></figure>
+<figure><figcaption>Draft half-step samples</figcaption>
+<svg id="draft-graph" viewBox="0 0 320 220" role="img" aria-label="Draft sampled cubic"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / DIVIDED DIFFERENCE TRIANGLE</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable exact coefficient triangle">
+<table><caption>Exact divided differences by order; first entry is the Newton coefficient</caption>
+<thead><tr><th scope="col">Order</th><th scope="col">Entry 1</th><th scope="col">Entry 2</th>
+<th scope="col">Entry 3</th><th scope="col">Entry 4</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>The eleven circles are actual polynomial values at half-step positions. The connecting segments are only
+a sampled guide, not the exact continuous curve. The orange square marks the selected probe.
+Both plots use a shared fixed coordinate scale.</p></section>
+<aside><p class="label">NONUNIFORM NODE CONTROL / DRAFT</p>
+<label for="v0">y at x = −2</label><input id="v0" type="number" min="-2" max="2" step="1" value="-2">
+<label for="v1">y at x = −1</label><input id="v1" type="number" min="-2" max="2" step="1" value="-1">
+<label for="v2">y at x = 1</label><input id="v2" type="number" min="-2" max="2" step="1" value="1">
+<label for="v3">y at x = 3</label><input id="v3" type="number" min="-2" max="2" step="1" value="2">
+<label for="q">Probe index q (x=q/2) <output id="q-label"></output></label>
+<input id="q" type="range" min="-4" max="6" step="1" value="0">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study nodes</h2><div id="presets" class="presets"></div>
+<p>Use integer node values −2 through2. Move the range with arrows, Home or End.
+Apply a valid changed draft, Undo or Reset. Invalid drafts cannot apply.</p></aside></div>
+<section class="notes"><h2>Read the Newton basis</h2><p>Reference: <a href="https://dlmf.nist.gov/3.3">NIST DLMF interpolation</a>.
+Each successive divided difference uses a wider nonuniform node interval.
+The first value of every row forms the coefficients in Newton's nested polynomial expression.</p></section></main>
+<footer>Independent algebra education · declared symbolic nodes · no stored data</footer>
+<script type="module" src="./app.mjs"></script></body></html>
